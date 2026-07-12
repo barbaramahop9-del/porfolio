@@ -1,5 +1,8 @@
-#bienvenue sur mon porfolio
-je m'appelle patricia barbara MAHOP
-je suis étudiante en science du langage parcours ,langage,information et cognition numérique à l'université de Paris Nanterre.
-je m'intéresse au Traitement Automatique des Langues (TAL), à l'intelligence Artificielle et à la Programmation .
-Vous trouverez ici mes projets , mes exercices et mon évolution.
+#Bonjour , je m'appelle Patricia Barbara Mahop 
+Etudiante en licence Sciences du Langage _ Parcours Langage, Information et Cognition Numérique à l'Université de Paris Nanterre.
+Je me forme en :
+_ python
+_Git et Github
+_Traitement Automatique des Langues (TAL/NLP)
+_Intelligence Artificielle 
+Ce porfolio représente mes projets , mes exercices et mon évolution.
